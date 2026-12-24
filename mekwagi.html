@@ -1565,7 +1565,7 @@ body.decopen #screen-customer .custcard{max-height:100%!important}
 </style>
 <style>
 /* الصفحة بقت بتتسكرول عشان المقالة تحت اللعبة */
-html{overflow-y:auto!important;overflow-x:hidden!important;position:static!important;height:auto!important}
+html{scroll-behavior:smooth;overflow-y:auto!important;overflow-x:hidden!important;position:static!important;height:auto!important}
 body{height:auto!important;min-height:100%!important;overflow:visible!important;position:static!important}
 .post,footer.site-foot{position:relative;z-index:70}
 #app{position:relative!important;inset:auto!important}
@@ -1590,9 +1590,87 @@ footer.site-foot{max-width:660px;margin:22px auto 0;padding:16px 16px 30px;
 footer.site-foot a{color:#d9b96a;text-decoration:none}
 @media(max-width:400px){.post h2{font-size:22px}.post p,.post li{font-size:15px}}
 </style>
+<style>
+/* ==== صفحة اللعبة: العنوان + الأقسام ==== */
+.ghead{background:#120d0a;padding:16px 16px 14px;border-bottom:1px solid rgba(217,185,106,.16)}
+.ghead .in{max-width:660px;margin:0 auto}
+.ghead h1{font-family:"Falah Display","Noto Kufi Arabic",serif;font-weight:700;margin:0 0 6px;
+  font-size:clamp(24px,7vw,34px);line-height:1.25;color:#ffe6ab}
+.ghead p{margin:0;color:#e8d3a8;font-size:clamp(14px,3.8vw,16px);line-height:1.6;max-width:44ch}
+.gbody{background:#120d0a;padding:14px 16px 0}
+.gbody .in{max-width:660px;margin:0 auto}
+.gchips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.gchip{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(217,185,106,.34);
+  background:rgba(217,185,106,.07);color:#e9d6ae;font-size:13px;font-weight:700;
+  padding:6px 13px;border-radius:999px;white-space:nowrap}
+.gchip.go{background:rgba(217,185,106,.18);border-color:rgba(243,215,154,.6);color:#ffe6ab;text-decoration:none}
+.gchip.go:hover{background:rgba(217,185,106,.3)}
+.gsec{margin-top:28px;scroll-margin-top:16px}
+.gsec h2{font-family:"Falah Display","Noto Kufi Arabic",serif;font-weight:700;margin:0 0 12px;
+  font-size:clamp(20px,5.4vw,26px);line-height:1.3;color:#ffe6ab}
+.gcards{display:grid;gap:10px}
+.gcard{display:block;border:1px solid rgba(217,185,106,.3);border-radius:14px;padding:13px 14px;
+  background:rgba(255,255,255,.025);text-decoration:none}
+.gcard:hover{border-color:rgba(243,215,154,.6);background:rgba(217,185,106,.07)}
+.gcard b{display:block;color:#ffe6ab;font-size:15.5px;line-height:1.5;margin-bottom:4px}
+.gcard span{display:block;color:#e8d3a8;font-size:13.5px;line-height:1.8}
+.gsteps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.gsteps li{display:flex;gap:10px;align-items:flex-start}
+.gsteps .n{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(217,185,106,.14);border:1px solid rgba(217,185,106,.4);color:#ffe6ab;
+  font-size:13px;font-weight:800;margin-top:2px}
+.gsteps .t{color:#e8d3a8;font-size:15px;line-height:1.9}
+.glist{margin:0;padding-inline-start:18px}
+.glist li{color:#e8d3a8;font-size:15px;line-height:1.9;margin-bottom:7px}
+.gqa{margin:0 0 16px}
+.gqa b{display:block;color:#ffe6ab;font-size:15.5px;line-height:1.6;margin-bottom:4px}
+.gqa p{margin:0;color:#e8d3a8;font-size:14.5px;line-height:1.85}
+footer.site-foot{max-width:660px;margin:26px auto 0;padding:16px 16px 30px;
+  border-top:1px solid rgba(217,185,106,.16);color:#a98f63;font-size:12.5px;line-height:1.9;text-align:center}
+footer.site-foot a{color:#d9b96a;text-decoration:none}
+</style>
+<style>
+/* ==== لينكات القنوات في الفوتر ==== */
+footer.site-foot .social{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px;justify-content:center}
+footer.site-foot .soc{display:inline-flex;align-items:center;border:1px solid rgba(217,185,106,.32);
+  background:rgba(217,185,106,.07);color:#d9b96a;font-weight:700;font-size:12.5px;
+  padding:6px 14px;border-radius:999px;text-decoration:none}
+footer.site-foot .soc:hover{background:rgba(217,185,106,.16);border-color:rgba(243,215,154,.6);color:#f3d79a}
+</style>
+<style>
+/* ==== كوفر اللعبة (مكان شاشة لف الموبايل) ==== */
+.gamebox{position:relative;overflow:hidden;background:#120b07}
+.gamebox.cover-open{transition:height .5s cubic-bezier(.2,.8,.25,1)}
+.gc-back{position:absolute;inset:0;z-index:490;background:#120b07}
+.gcover{position:absolute;top:0;bottom:0;left:0;right:0;margin:0 auto;width:calc(100% - 32px);
+  max-width:520px;z-index:500;border-radius:14px;
+  overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:10px;background:#120b07;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+.gcover .gc-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  object-position:center 42%;display:block}
+.gcover .gc-dim{position:absolute;inset:0;pointer-events:none;background:rgba(9,5,2,.34)}
+.gcover .gc-dim::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(9,5,2,.04) 0%,rgba(9,5,2,.10) 45%,rgba(9,5,2,.72) 100%)}
+.gcover .gc-btn{position:relative;z-index:2;display:inline-flex;align-items:center;gap:10px;
+  font-family:inherit;font-weight:800;font-size:clamp(17px,4.6vw,22px);color:#2a1a08;border:0;
+  padding:14px 36px;border-radius:999px;cursor:pointer;
+  background:linear-gradient(180deg,#f7dfa6,#d9b96a);
+  box-shadow:0 10px 26px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.55)}
+.gcover .gc-btn:active{transform:translateY(1px)}
+.gcover .gc-note{position:relative;z-index:2;margin:0;color:#f3e2bd;font-size:13px;font-weight:700;
+  text-shadow:0 1px 4px rgba(0,0,0,.85)}
+.gtoast{position:absolute;top:10px;left:50%;transform:translateX(-50%);z-index:600;
+  background:rgba(18,11,7,.94);border:1px solid rgba(217,185,106,.55);color:#f3d79a;
+  font-size:12.5px;font-weight:700;padding:8px 15px;border-radius:999px;white-space:nowrap;
+  cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+#rotate{display:none!important}</style>
 </head>
 <body>
 <div id="frame" aria-hidden="true"></div>
+<div class="ghead"><div class="in">
+  <h1>حكاوي المكوجي</h1>
+  <p>٣ أيام، محل مكوجي في حارة، وإيجار ٢٥٠ جنيه لازم يتلم.</p>
+</div></div>
 <div id="app">
   <div id="shopbg" aria-hidden="true">
     <svg viewBox="0 0 900 500" preserveAspectRatio="xMidYMid slice">
@@ -7034,24 +7112,69 @@ function advanceStory() {
 }
 
 </script>
-<section class="post" id="about">
-  <div class="post-in">
-    <h2>محل في حارة ضيقة</h2>
-      <p>حسين فتح محل مكوجي صغير في حارة ضيقة، بين قهوة عم رجب وورشة حودة، بفلوس السنين. الإيجار بعد ٣ أيام، والقمصان معلقة مستنية على الطاولة.</p>
-      <p>الشغل بالإيد. تسحب صباعك على القميص، والكرمشة تروح من مكان المكواة. لو ظهرت بقعة، ارفع صباعك على طول قبل ما تثبت في القماش، لأن البقعة اللي ثبتت مش بتطلع، والقميص بيطلع من المحل فيه عيب.</p>
-      <p>وكل زبون له حكاية وهو قاعد: عم رجب صاحب القهوة، وحودة السباك، وأبو خليل السمكري، وفاطمة الجارة، ومجدي المحاسب، وغيرهم من أهل الحارة. لو كويت بهدوء بتسمع الحكاية كلها، ولو استعجلت بتاخد من صبر الزبون. الشاي بيطوّل الحكاية، بس الطابور بره مش بيستنى.</p>
-      <p>وفي وسط اليوم مواقف بتختار فيها: تسلّم الشغل زي ما هو وتكسب وقت، ولا تكمّل والطابور يستنى. الحساب في الآخر على الشغل: اللي فيه كرمشة بيدفع أقل، واللي اتعمل نضيف بيسيب زيادة. وفي الدفتر ديون ناس مش هتدفع لوحدها، لازم تطلبها. والأيام تلاتة بس، فكل ساعة بتفرق. ولو الإيجار ما جاش في ميعاده، المفتاح بيرجع.</p>
-    <h3>إزاي تلعب</h3>
-    <ul>
-        <li>اسحب صباعك على القميص لحد ما الكرمشة تروح.</li>
-        <li>شوف بقعة؟ ارفع صباعك قبل ما تثبت في القماش.</li>
-        <li>اسمع حكاية الزبون بهدوء، والشاي بيساعد، بس الطابور بيستنى.</li>
-        <li>لمّ فلوسك من الدفتر، وسدّد الإيجار قبل آخر اليوم التالت.</li>
-    </ul>
-    <p class="links"><a href="index.html">كل الألعاب</a> <span>·</span> <a href="falah.html">فلاح الغيط</a> <span>·</span> <a href="newgame.html">اللعبة الجديدة</a></p>
+<div class="gbody"><div class="in">
+  <div class="gchips">
+    <span class="gchip">لاعب واحد</span>
+    <span class="gchip">موبايل (بالعرض) وكمبيوتر</span>
+    <a class="gchip go" href="mekwagi.html" target="_blank" rel="noopener">افتح في صفحة كاملة</a>
   </div>
-</section>
+
+  <section class="gsec" id="guides">
+    <h2>أدلة ومقالات</h2>
+    <div class="gcards">
+<a class="gcard" href="#how"><b>دليل المكوجي: إزاي تلمّ الإيجار في ٣ أيام</b><span>إزاي تكوي، تسمع الحكاية، تاخد حسابك، وتلحق الإيجار قبل آخر يوم.</span></a>
+<a class="gcard" href="#know"><b>زباين الحارة وحكاياتهم</b><span>مين بيقف على الباب كل يوم، وبيحكي إيه، وبيعمل إيه في القميص.</span></a>
+    </div>
+  </section>
+
+  <section class="gsec" id="how">
+    <h2>إزاي تلعب</h2>
+    <ol class="gsteps">
+<li><span class="n">١</span><span class="t">اسحب صباعك على القميص، والكرمشة تروح من مكان المكواة.</span></li>
+<li><span class="n">٢</span><span class="t">لو ظهرت بقعة، ارفع صباعك على طول قبل ما تثبت في القماش.</span></li>
+<li><span class="n">٣</span><span class="t">كوّي بهدوء تسمع حكاية الزبون كاملة، وكل ما تستعجل صبره بيقل.</span></li>
+<li><span class="n">٤</span><span class="t">«اسقيه شاي» بيطوّل الحكاية، بس الطابور بره مش بيستنى.</span></li>
+<li><span class="n">٥</span><span class="t">«سلّم القميص» لما النظافة تطلع فوق، والزبون بيحاسب على الشغل.</span></li>
+<li><span class="n">٦</span><span class="t">لمّ فلوسك من الدفتر، وسدّد الإيجار قبل آخر اليوم التالت.</span></li>
+    </ol>
+  </section>
+
+  <section class="gsec" id="tips">
+    <h2>نصايح</h2>
+    <ul class="glist">
+<li>الشغل النضيف بيدفع أكتر، والكرمشة بتنزّل الحساب.</li>
+<li>البقعة اللي ثبتت مش بتطلع، والقميص بيطلع من المحل فيه عيب.</li>
+<li>الزبون المستعجل بيدفع زيادة لو خلصت له بسرعة.</li>
+<li>الثقة اللي فوق بتزيد وتنقص على حسب شغلك مع الناس.</li>
+<li>الدفتر فيه ديون ناس، ولو ما طلبتها مش هتجيلك لوحدها.</li>
+    </ul>
+  </section>
+
+  <section class="gsec" id="know">
+    <h2>حاجات تعرفها</h2>
+    <ul class="glist">
+<li>٣ أيام، والإيجار ٢٥٠ جنيه لازم يتلم.</li>
+<li>٤ زباين كل يوم: اليوم الأول رجب ونوال وحودة وكريم، والتاني أم صابر وهدى وسيد وأبو خليل.</li>
+<li>الحساب بيبدأ من ٢٠ جنيه للقطعة، والبخشيش من ٦ لـ٨ جنيه.</li>
+<li>الثقة بتبدأ ٥٠، و«الأسطى» بيبدأ من ٠ وبيزيد مع الشغل النضيف.</li>
+<li>الحكاية الكاملة محتاجة حوالي ٢٦ ثانية كوي هادي.</li>
+<li>المحل بين قهوة عم رجب وورشة حودة، والحارة كلها بتتكلم عن الشغل.</li>
+    </ul>
+  </section>
+
+  <section class="gsec" id="faq">
+    <h2>أسئلة متكررة</h2>
+<div class="gqa"><b>لو سلّمت القميص وفيه كرمشة؟</b><p>الزبون بياخده بس بيحسب أقل، والكلام بيمشي في الحارة والقهوة.</p></div>
+<div class="gqa"><b>إزاي أسمع الحكاية كاملة؟</b><p>كوّي بهدوء من غير ما تستعجل. الحكاية محتاجة حوالي ٢٦ ثانية كوي هادي.</p></div>
+<div class="gqa"><b>الدفتر بيعمل إيه؟</b><p>بيسجّل الزباين اللي دفعوا جزء، وتقدر تطلب الباقي منه في أي وقت.</p></div>
+<div class="gqa"><b>إيه اللي بيحصل لو الإيجار ما جاش؟</b><p>صاحب المحل بيقف على الباب، والمفتاح بيرجع، والمحل يقفل.</p></div>
+  </section>
+</div></div>
 <footer class="site-foot">
+  <div class="social">
+    <a class="soc" href="https://youtube.com/@magedgames-y8x" target="_blank" rel="noopener">يوتيوب</a>
+    <a class="soc" href="https://www.tiktok.com/@magedgamesy8x" target="_blank" rel="noopener">تيك توك</a>
+  </div>
   <a href="index.html">ألعاب ماجد</a> · كل الألعاب تشتغل على الموبايل من غير تحميل
 </footer>
 <script>
@@ -7062,5 +7185,56 @@ function advanceStory() {
   app.parentNode.insertBefore(w,app); w.appendChild(app);
 })();
 </script>
+<script>
+(function(){
+  var box=document.getElementById('appclip');
+  if(!box){
+    var root=document.getElementById('root');
+    if(!root) return;
+    var w=document.createElement('div'); w.className='gamebox';
+    root.parentNode.insertBefore(w,root); w.appendChild(root); box=w;
+  } else { box.className=(box.className?box.className+' ':'')+'gamebox'; }
+
+  var back=document.createElement('div'); back.className='gc-back'; box.appendChild(back);
+  var cover=document.createElement('div');
+  cover.className='gcover'; cover.id='gcover';
+  var img=document.createElement('img'); img.className='gc-img'; img.src='mekwagi.jpg'; img.alt='';
+  var dim=document.createElement('div'); dim.className='gc-dim';
+  var btn=document.createElement('button'); btn.type='button'; btn.className='gc-btn';
+  btn.textContent='\u25B6 العب';
+  var note=document.createElement('p'); note.className='gc-note';
+  note.textContent='مجاني \u00B7 من غير تحميل';
+  cover.appendChild(img); cover.appendChild(dim);
+  cover.appendChild(btn); cover.appendChild(note);
+  box.appendChild(cover);
+
+  function closedHeight(){ return Math.round((Math.min(box.clientWidth,552)-32)/1.2); }
+  var full = Math.round(box.getBoundingClientRect().height);
+  if(!full || full < closedHeight()+40) full = Math.max(window.innerHeight, closedHeight()+40);
+  box.style.height = closedHeight()+'px';
+  box.classList.add('cover-open');
+
+  window.addEventListener('resize', function(){
+    if(cover.style.display!=='none') box.style.height = closedHeight()+'px';
+  });
+
+  btn.addEventListener('click', function(){
+    cover.style.display='none';
+    back.style.display='none';
+    box.style.height = full+'px';
+    var t=document.createElement('div'); t.className='gtoast';
+    t.textContent='لفّ الموبايل بالعرض لأحسن تجربة';
+    box.appendChild(t);
+    var g=box.querySelector('.falah-root')||document.getElementById('app')||box;
+    g.setAttribute('tabindex','-1');
+    try{ g.focus({preventScroll:true}); }catch(e){ try{ g.focus(); }catch(e2){} }
+    var kill=function(){ if(t.parentNode) t.parentNode.removeChild(t); };
+    setTimeout(kill,4000);
+    t.addEventListener('click',kill);
+    setTimeout(function(){ box.style.height=''; box.classList.remove('cover-open'); }, 560);
+  });
+})();
+</script>
+
 </body>
 </html>
