@@ -416,5 +416,16 @@ footer .soc:hover{background:rgba(217,185,106,.16);border-color:rgba(243,215,154
   });
 })();
 </script>
+
+<style id="stackfix">
+.grid{grid-template-columns:1fr!important}
+.card{flex-direction:row!important;align-items:stretch}
+.card .thumb{flex:0 0 40%!important;aspect-ratio:auto!important;min-height:132px}
+.card .body{padding:14px 16px!important;justify-content:center}
+.card.wide .thumb{flex:0 0 40%!important;min-height:132px!important}
+.card.wide .body{padding:14px 16px!important}
+.card h3{font-size:clamp(16px,4.4vw,20px)!important}
+@media(min-width:720px){.grid{grid-template-columns:1fr!important}}
+</style>
 </body>
 </html>
