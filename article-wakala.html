@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#120b07">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d9b96a'/%3E%3Ctext x='32' y='45' font-size='34' font-family='system-ui,sans-serif' font-weight='bold' text-anchor='middle' fill='%232a1a08'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<title>الوكالة: نفس الأرض، حكاية تانية | ألعاب ماجد</title>
+<meta name="description" content="اللعبة الجديدة من عالم فلاح الغيط. إيه اللي معروف عنها، وإيه اللي لسه مش معروف.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ألعاب ماجد">
+<meta property="og:title" content="الوكالة: نفس الأرض، حكاية تانية | ألعاب ماجد">
+<meta property="og:description" content="اللعبة الجديدة من عالم فلاح الغيط. إيه اللي معروف عنها، وإيه اللي لسه مش معروف.">
+<meta property="og:url" content="https://magedgamesy8x-star.github.io/magedgames/article-wakala.html">
+<meta property="og:image" content="https://magedgamesy8x-star.github.io/magedgames/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ألعاب ماجد">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="الوكالة: نفس الأرض، حكاية تانية | ألعاب ماجد">
+<meta name="twitter:description" content="اللعبة الجديدة من عالم فلاح الغيط. إيه اللي معروف عنها، وإيه اللي لسه مش معروف.">
+<meta name="twitter:image" content="https://magedgamesy8x-star.github.io/magedgames/preview.jpg">
+<style>
+:root{
+  --bg:#120b07; --bg2:#1a1009; --card:#1e120a; --line:rgba(217,185,106,.26);
+  --acc:#d9b96a; --acc2:#f3d79a; --ink:#efe3cd; --mut:#b79a6a; --dim:#c2ab8e;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:radial-gradient(130% 60% at 50% 0%,#2a180d 0%,#150c07 42%,#0d0705 100%) no-repeat,#0d0705;
+  color:var(--ink);line-height:1.6;
+  font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Arabic","Noto Kufi Arabic",Tahoma,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+
+/* ===== header ===== */
+.hdr{position:sticky;top:0;z-index:30;background:rgba(18,11,7,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:12px;min-height:58px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:19px;color:#fff4de}
+.brand .mark{width:28px;height:28px;border-radius:9px;background:linear-gradient(160deg,#f3d79a,#c79a4d);
+  display:grid;place-items:center;color:#2a1a08;font-size:15px;font-weight:900;flex:none}
+.hdr .go{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;background:var(--acc);color:#2a1a08;
+  font-weight:800;font-size:13.5px;padding:7px 15px;border-radius:999px}
+.hdr .go:hover{background:var(--acc2)}
+
+/* ===== hero ===== */
+.hero{padding:28px 0 4px}
+.hero h1{margin:0 0 8px;font-size:clamp(28px,6.4vw,52px);font-weight:800;line-height:1.2;color:#fff4de;letter-spacing:-.2px}
+.hero p{margin:0;color:var(--mut);font-size:clamp(14px,3.7vw,18px);max-width:44ch}
+
+/* ===== chips ===== */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 20px}
+.chip{padding:7px 16px;border-radius:999px;background:var(--bg2);border:2px solid var(--line);
+  color:var(--ink);font-weight:800;font-size:14px;transition:background .15s,color .15s,border-color .15s}
+.chip:hover{border-color:var(--acc)}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#2a1a08}
+.chip{white-space:nowrap}
+@media(max-width:400px){.chips{gap:6px;flex-wrap:nowrap}.chip{padding:6px 12px;font-size:13px}}
+
+/* ===== grid ===== */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+section{scroll-margin-top:74px}
+
+/* featured */
+.feat{position:relative;display:block;grid-column:1/-1;border-radius:20px;overflow:hidden;
+  background:var(--card);border:1px solid var(--line);aspect-ratio:4/3;
+  box-shadow:0 18px 40px rgba(0,0,0,.5);transition:transform .2s,box-shadow .2s}
+.feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 44%;
+  transition:transform .4s}
+.feat .scrim{position:absolute;inset:0;background:linear-gradient(0deg,rgba(9,5,2,.97) 0%,rgba(9,5,2,.88) 26%,rgba(9,5,2,.55) 48%,rgba(9,5,2,.06) 74%)}
+.feat .txt{position:absolute;inset-inline:0;bottom:0;padding:14px 15px 15px;display:flex;flex-direction:column;gap:7px}
+.feat h2{margin:0;font-size:clamp(23px,5.8vw,40px);font-weight:800;line-height:1.15;color:#fff6e6;
+  text-shadow:0 3px 18px rgba(0,0,0,.7)}
+.feat .sub{margin:0;color:#e8d6b6;font-size:clamp(12.5px,3.2vw,16.5px);line-height:1.5;max-width:48ch;text-wrap:balance}
+.feat:hover{transform:translateY(-3px);box-shadow:0 22px 48px rgba(0,0,0,.6)}
+.feat:hover img{transform:scale(1.04)}
+
+/* badges */
+.badge{position:absolute;top:11px;inset-inline-start:11px;background:var(--acc);color:#2a1a08;
+  font-weight:800;font-size:11.5px;padding:4px 11px;border-radius:999px;box-shadow:0 6px 14px rgba(0,0,0,.45);z-index:2}
+.badge.ghost{background:rgba(18,11,7,.72);color:var(--acc2);border:1px solid var(--line);box-shadow:none}
+
+/* play pill */
+.pill{display:inline-flex;align-items:center;gap:7px;width:max-content;background:var(--acc);color:#2a1a08;
+  font-weight:800;font-size:13.5px;padding:9px 18px;border-radius:12px;
+  box-shadow:0 6px 16px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.35);transition:background .15s,transform .12s}
+.pill svg{width:15px;height:15px;flex:none}
+.pill:hover{background:var(--acc2)}
+.feat:hover .pill{background:var(--acc2)}
+
+/* small cards */
+.card{display:flex;flex-direction:column;border-radius:var(--r);overflow:hidden;background:linear-gradient(180deg,#20130a,#160d07);
+  border:1px solid var(--line);box-shadow:0 12px 28px rgba(0,0,0,.4);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(0,0,0,.5)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#0f0906}
+.card .thumb img{width:100%;height:100%;object-fit:cover;object-position:center 40%;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .body{padding:10px 11px 12px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card h3{margin:0;font-size:clamp(15px,3.9vw,19px);font-weight:800;color:#ffe9bd;line-height:1.25}
+.card p{margin:0;color:var(--dim);font-size:clamp(11.5px,2.9vw,13.5px);line-height:1.55;text-wrap:balance}
+.card .pill{margin-top:9px;font-size:clamp(11.5px,2.9vw,13.5px);padding:7px 14px}
+
+/* soon card */
+.soon-art{display:grid;place-items:center;background:#120b07;border-bottom:1px dashed rgba(217,185,106,.28)}
+.soon-art svg.bg{position:absolute;inset:-6%;width:112%;height:112%;display:block;filter:blur(1.4px) saturate(1.05)}
+.soon-art::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(0deg,rgba(9,5,2,.62) 0%,rgba(9,5,2,.10) 48%,rgba(9,5,2,.40) 100%)}
+.soon-art.night::after{background:linear-gradient(0deg,rgba(9,5,2,.35) 0%,rgba(9,5,2,.02) 45%,rgba(9,5,2,.34) 100%)}
+.soon-chip{position:relative;z-index:1;display:inline-flex;align-items:center;gap:6px;
+  background:rgba(18,11,7,.72);border:1px solid rgba(217,185,106,.5);color:#f3d79a;
+  font-weight:800;font-size:12px;padding:6px 14px;border-radius:999px;letter-spacing:.2px;white-space:nowrap}
+.soon-chip.hot{background:rgba(217,185,106,.16);border-color:rgba(243,215,154,.7)}
+
+.card.soon{border-style:dashed;border-color:rgba(217,185,106,.3);box-shadow:none;background:rgba(255,255,255,.015)}
+.card.soon:hover{transform:none;box-shadow:none}
+
+/* banner card: full width right under the featured card, art on the side */
+.card.wide{grid-column:1/-1;flex-direction:row;align-items:stretch}
+.card.wide .thumb{flex:0 0 45%;aspect-ratio:auto;min-height:132px;border-bottom:0;
+  border-inline-end:1px dashed rgba(217,185,106,.28)}
+.card.wide .body{justify-content:center;padding:11px 12px 12px}
+.card.wide .pill{margin-top:7px}
+.card.newgame .thumb{border-bottom:0;border-inline-end:0}
+
+/* ===== surprise list ===== */
+.surprise .lead{margin:-2px 0 14px;color:var(--mut);font-size:13.5px;line-height:1.6;text-wrap:balance}
+.slist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.srow{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.02);
+  border:1px solid rgba(217,185,106,.18);border-radius:14px;padding:11px 13px}
+.srow .stxt{min-width:0}
+.srow b{display:block;font-size:clamp(13.5px,3.4vw,15px);font-weight:800;color:#dcc9a6;line-height:1.35}
+.srow small{display:block;margin-top:2px;color:#9d8767;font-size:clamp(11.5px,3vw,12.5px);line-height:1.55}
+.stag{flex:none;margin-inline-start:auto;font-size:11.5px;font-weight:800;padding:4px 11px;border-radius:999px;
+  border:1px solid rgba(217,185,106,.32);color:#c2a675;background:rgba(217,185,106,.06);white-space:nowrap}
+.stag.hot{color:#f3d79a;border-color:rgba(217,185,106,.5);background:rgba(217,185,106,.11)}
+
+/* ===== how ===== */
+.band{margin-top:34px}
+.band h2{font-size:clamp(18px,4.4vw,24px);font-weight:800;margin:0 0 12px;color:var(--acc2)}
+.how{display:grid;gap:10px}
+.how-item{display:flex;gap:11px;align-items:flex-start;background:rgba(255,255,255,.025);border:1px solid var(--line);
+  border-radius:14px;padding:12px 14px}
+.how-item .ic{width:30px;height:30px;flex:none;display:grid;place-items:center;border-radius:9px;
+  background:rgba(217,185,106,.12);color:var(--acc2);font-size:15px;font-weight:800}
+.how-item b{display:block;font-size:14.5px;color:#f0dcb6;font-weight:800}
+.how-item small{color:var(--mut);font-size:12.5px;line-height:1.55;display:block}
+
+.about{margin-top:30px;max-width:52ch}
+.about p{color:var(--dim);font-size:14px;line-height:1.8;margin:0}
+
+footer{margin-top:30px;padding:20px 0 34px;border-top:1px solid rgba(217,185,106,.16);
+  color:#9d8560;font-size:12.5px;line-height:1.9}
+footer b{color:#c9a86a;font-weight:700}
+
+@media(min-width:720px){
+  .feat{aspect-ratio:21/9;max-height:470px}
+  .grid{gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card.wide .thumb{flex:0 0 42%;min-height:224px}
+  .card.wide .body{padding:18px 22px;gap:8px}
+  .card.wide h3{font-size:clamp(20px,2.2vw,26px)}
+  .card.wide p{font-size:15px;max-width:46ch}
+  .card .body{padding:14px 15px 16px;gap:7px}
+  .how{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .how-item{flex-direction:column;gap:8px}
+  .about p{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .feat,.feat img,.card,.card .thumb img{transition:none}
+}
+
+/* ==== لينكات القنوات في الفوتر ==== */
+footer .social{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+footer .soc{display:inline-flex;align-items:center;border:1px solid rgba(217,185,106,.32);
+  background:rgba(217,185,106,.07);color:#d9b96a;font-weight:700;font-size:12.5px;
+  padding:6px 14px;border-radius:999px;text-decoration:none}
+footer .soc:hover{background:rgba(217,185,106,.16);border-color:rgba(243,215,154,.6);color:#f3d79a}
+
+/* ===== المقالات ===== */
+.page-head{padding:26px 0 4px}
+.page-head h1{margin:0 0 8px;font-size:clamp(27px,6.2vw,46px);font-weight:800;line-height:1.2;color:#fff4de;letter-spacing:-.2px}
+.page-head p{margin:0;color:var(--mut);font-size:clamp(14px,3.7vw,17px);max-width:54ch}
+.crumb{display:inline-flex;align-items:center;gap:6px;margin:16px 0 0;color:var(--acc2);
+  font-weight:800;font-size:13.5px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;
+  background:rgba(217,185,106,.07)}
+.crumb:hover{background:rgba(217,185,106,.15);border-color:rgba(243,215,154,.55)}
+.post-meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.post-meta span{font-size:12px;font-weight:800;color:#c2a675;border:1px solid rgba(217,185,106,.26);
+  background:rgba(217,185,106,.06);padding:4px 12px;border-radius:999px}
+.cover{margin:16px 0 0;border-radius:20px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 18px 40px rgba(0,0,0,.5);aspect-ratio:16/9;background:#0f0906}
+.cover img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.article{padding:20px 0 0;max-width:66ch}
+.article p{margin:0 0 14px;color:#ddc9a6;font-size:clamp(15px,3.9vw,17px);line-height:1.95}
+.article h2{margin:26px 0 10px;font-size:clamp(19px,4.6vw,24px);font-weight:800;color:var(--acc2);line-height:1.35}
+.article ul{margin:0 0 16px;padding-inline-start:20px;color:#ddc9a6;
+  font-size:clamp(15px,3.9vw,17px);line-height:1.9}
+.article li{margin:0 0 6px}
+.article b{color:#f7e3b6}
+.article a{color:var(--acc2);text-decoration:underline;text-underline-offset:3px}
+.quote{margin:18px 0;padding:14px 16px;border-inline-start:3px solid var(--acc);
+  background:rgba(217,185,106,.07);border-radius:12px;color:#f0dcb6;font-weight:700;line-height:1.85;
+  font-size:clamp(14.5px,3.8vw,16.5px)}
+.note{margin:20px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;
+  background:rgba(255,255,255,.02)}
+.note b{display:block;margin:0 0 4px;color:var(--acc2);font-size:14.5px}
+.note p{margin:0;color:var(--dim);font-size:14px;line-height:1.8}
+.more{margin:26px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:16px;
+  background:rgba(255,255,255,.02)}
+.more b{display:block;margin:0 0 6px;color:var(--acc2);font-size:14.5px}
+.more a{display:block;padding:9px 0;border-top:1px solid rgba(217,185,106,.16);
+  color:#e8d6b6;font-weight:700;font-size:14.5px}
+.more a:first-of-type{border-top:0}
+.more a:hover{color:var(--acc2)}
+.thumb.art{background:radial-gradient(120% 90% at 50% 10%,#2a180d,#100a06 70%)}
+.thumb.art svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+@media(min-width:720px){.cover{aspect-ratio:21/9}}
+</style>
+</head>
+<body>
+<div id="fbhint" style="display:none;position:fixed;top:0;left:0;right:0;z-index:9999;background:#1d130b;border-bottom:2px solid #d9b96a;color:#f3d79a;font-family:system-ui,sans-serif;font-size:15px;line-height:1.6;padding:12px 44px 12px 14px;text-align:right;direction:rtl">
+لو اللعبة مش شغالة، دوس على ⋯ فوق واختار «فتح في المتصفح».
+<button onclick="document.getElementById('fbhint').remove()" aria-label="قفل" style="position:absolute;top:6px;left:8px;background:none;border:0;color:#f3d79a;font-size:20px;line-height:1;padding:6px 8px;cursor:pointer">×</button>
+</div>
+<script>
+(function(){try{var ua=navigator.userAgent||'';if(/FBAN|FBAV|FB_IAB|Instagram|Line\/|Messenger/i.test(ua)){var h=document.getElementById('fbhint');if(h){h.style.display='block';document.body.style.paddingTop='64px';}}}catch(e){}})();
+</script>
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark">م</span>ألعاب ماجد</a>
+    <a class="go" href="falah.html">العب دلوقتي</a>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+
+    <a class="crumb" href="articles.html">← كل المقالات</a>
+    <div class="page-head">
+      <h1>الوكالة: نفس الأرض، حكاية تانية</h1>
+      <p>اللعبة الجديدة من عالم فلاح الغيط. لسه بتتجهز، ومش جاهزة تتلعب.</p>
+      <div class="post-meta"><span>اللعبة الجديدة</span><span>لسه بتتجهز</span></div>
+    </div>
+    <figure class="cover"><img src="falah.jpg" alt="فلاح الغيط: زقاق في القرية وقت الغروب" width="1600" height="900" loading="eager" fetchpriority="high"></figure>
+
+    <article class="article">
+      <p>ده النص اللي على صفحة اللعبة، وده كل اللي نقدر نقوله دلوقتي بصدق:</p>
+
+      <div class="quote">«لعبة تانية من نفس الأرض: نفس التراب، ونفس الناس اللي بتشقى فيه، وحكاية جديدة خالص. لسه بنجهزها دلوقتي، ومش جاهزة تتلعب.»</div>
+
+      <h2>إيه اللي معروف</h2>
+      <ul>
+        <li>إنها من نفس عالم فلاح الغيط: نفس الأرض، ونفس الناس اللي بتشتغل فيها.</li>
+        <li>إن اسمها <b>الوكالة</b>.</li>
+        <li>إنها حكاية جديدة خالص، مش تكملة لحكاية الفدان.</li>
+        <li>إنها لسه بتتجهز.</li>
+      </ul>
+
+      <h2>إيه اللي مش معروف</h2>
+      <p>ميعاد النزول، وتفاصيل اللعب، وإزاي هتتربط بحكاية فلاح الغيط. الحاجات دي لسه بتتظبط، ومش هنقول عليها حاجة قبل ما تبقى جاهزة.</p>
+      <p>ومش هنوعد بميعاد ولا هنقول إنها خلصت وهي لسه. أول ما يبقى فيه حاجة تتلعب فعلًا، هنقول عليها هنا وعلى صفحة اللعبة.</p>
+
+      <div class="note"><b>الوكالة مش «موسم تاني»</b><p>الوكالة لعبة مستقلة. وأي موسم جاي لفلاح الغيط حاجة تانية خالص، ولسه مفيش فيه كلام.</p></div>
+
+      <p>صفحة اللعبة، وكل حاجة جديدة عنها: <a href="newgame.html">الوكالة</a>.</p>
+    </article>
+
+    <div class="more">
+      <b>اقرا كمان</b>
+      <a href="article-falah.html">فلاح الغيط: الفدان اللي فيه الحكاية</a>
+      <a href="article-work.html">إزاي بنعمل لعبة بتفتح على الموبايل في ثانية</a>
+    </div>
+
+    <footer>
+      <div class="social">
+        <a class="soc" href="https://youtube.com/@magedgames-y8x" target="_blank" rel="noopener">يوتيوب</a>
+        <a class="soc" href="https://www.tiktok.com/@magedgamesy8x" target="_blank" rel="noopener">تيك توك</a>
+      </div>
+      <b>ألعاب ماجد</b> · كل الألعاب تشتغل على الموبايل من غير تحميل
+    </footer>
+  </div>
+</main>
+</body>
+</html>
