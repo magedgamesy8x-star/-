@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#120b07">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d9b96a'/%3E%3Ctext x='32' y='45' font-size='34' font-family='system-ui,sans-serif' font-weight='bold' text-anchor='middle' fill='%232a1a08'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<title>تصميم ألعاب موبايل | ألعاب ماجد</title>
+<meta name="description" content="بصمم ألعاب موبايل بالعربي المصري بتفتح من اللينك. هنا إزاي بفكر في اللعبة، وإيه اللي أقدر أعمله لو عايز حد يعملك لعبة.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ألعاب ماجد">
+<meta property="og:title" content="تصميم ألعاب موبايل | ألعاب ماجد">
+<meta property="og:description" content="بصمم ألعاب موبايل بالعربي المصري بتفتح من اللينك. هنا إزاي بفكر في اللعبة، وإيه اللي أقدر أعمله لو عايز حد يعملك لعبة.">
+<meta property="og:url" content="https://magedgamesy8x-star.github.io/magedgames/design.html">
+<meta property="og:image" content="https://magedgamesy8x-star.github.io/magedgames/falah.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ألعاب ماجد">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تصميم ألعاب موبايل | ألعاب ماجد">
+<meta name="twitter:description" content="بصمم ألعاب موبايل بالعربي المصري بتفتح من اللينك. هنا إزاي بفكر في اللعبة، وإيه اللي أقدر أعمله لو عايز حد يعملك لعبة.">
+<meta name="twitter:image" content="https://magedgamesy8x-star.github.io/magedgames/falah.jpg">
+<style>
+:root{
+  --bg:#120b07; --bg2:#1a1009; --card:#1e120a; --line:rgba(217,185,106,.26);
+  --acc:#d9b96a; --acc2:#f3d79a; --ink:#efe3cd; --mut:#b79a6a; --dim:#c2ab8e;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:radial-gradient(130% 60% at 50% 0%,#2a180d 0%,#150c07 42%,#0d0705 100%) no-repeat,#0d0705;
+  color:var(--ink);line-height:1.6;
+  font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Arabic","Noto Kufi Arabic",Tahoma,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+
+/* ===== header ===== */
+.hdr{position:sticky;top:0;z-index:30;background:rgba(18,11,7,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:12px;min-height:58px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:19px;color:#fff4de}
+.brand .mark{width:28px;height:28px;border-radius:9px;background:linear-gradient(160deg,#f3d79a,#c79a4d);
+  display:grid;place-items:center;color:#2a1a08;font-size:15px;font-weight:900;flex:none}
+.hdr .go{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;background:var(--acc);color:#2a1a08;
+  font-weight:800;font-size:13.5px;padding:7px 15px;border-radius:999px}
+.hdr .go:hover{background:var(--acc2)}
+
+/* ===== hero ===== */
+.hero{padding:28px 0 4px}
+.hero h1{margin:0 0 8px;font-size:clamp(28px,6.4vw,52px);font-weight:800;line-height:1.2;color:#fff4de;letter-spacing:-.2px}
+.hero p{margin:0;color:var(--mut);font-size:clamp(14px,3.7vw,18px);max-width:44ch}
+
+/* ===== chips ===== */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 20px}
+.chip{padding:7px 16px;border-radius:999px;background:var(--bg2);border:2px solid var(--line);
+  color:var(--ink);font-weight:800;font-size:14px;transition:background .15s,color .15s,border-color .15s}
+.chip:hover{border-color:var(--acc)}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#2a1a08}
+.chip{white-space:nowrap}
+@media(max-width:400px){.chips{gap:6px;flex-wrap:nowrap}.chip{padding:6px 12px;font-size:13px}}
+
+/* ===== grid ===== */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+section{scroll-margin-top:74px}
+
+/* featured */
+.feat{position:relative;display:block;grid-column:1/-1;border-radius:20px;overflow:hidden;
+  background:var(--card);border:1px solid var(--line);aspect-ratio:4/3;
+  box-shadow:0 18px 40px rgba(0,0,0,.5);transition:transform .2s,box-shadow .2s}
+.feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 44%;
+  transition:transform .4s}
+.feat .scrim{position:absolute;inset:0;background:linear-gradient(0deg,rgba(9,5,2,.97) 0%,rgba(9,5,2,.88) 26%,rgba(9,5,2,.55) 48%,rgba(9,5,2,.06) 74%)}
+.feat .txt{position:absolute;inset-inline:0;bottom:0;padding:14px 15px 15px;display:flex;flex-direction:column;gap:7px}
+.feat h2{margin:0;font-size:clamp(23px,5.8vw,40px);font-weight:800;line-height:1.15;color:#fff6e6;
+  text-shadow:0 3px 18px rgba(0,0,0,.7)}
+.feat .sub{margin:0;color:#e8d6b6;font-size:clamp(12.5px,3.2vw,16.5px);line-height:1.5;max-width:48ch;text-wrap:balance}
+.feat:hover{transform:translateY(-3px);box-shadow:0 22px 48px rgba(0,0,0,.6)}
+.feat:hover img{transform:scale(1.04)}
+
+/* badges */
+.badge{position:absolute;top:11px;inset-inline-start:11px;background:var(--acc);color:#2a1a08;
+  font-weight:800;font-size:11.5px;padding:4px 11px;border-radius:999px;box-shadow:0 6px 14px rgba(0,0,0,.45);z-index:2}
+.badge.ghost{background:rgba(18,11,7,.72);color:var(--acc2);border:1px solid var(--line);box-shadow:none}
+
+/* play pill */
+.pill{display:inline-flex;align-items:center;gap:7px;width:max-content;background:var(--acc);color:#2a1a08;
+  font-weight:800;font-size:13.5px;padding:9px 18px;border-radius:12px;
+  box-shadow:0 6px 16px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.35);transition:background .15s,transform .12s}
+.pill svg{width:15px;height:15px;flex:none}
+.pill:hover{background:var(--acc2)}
+.feat:hover .pill{background:var(--acc2)}
+
+/* small cards */
+.card{display:flex;flex-direction:column;border-radius:var(--r);overflow:hidden;background:linear-gradient(180deg,#20130a,#160d07);
+  border:1px solid var(--line);box-shadow:0 12px 28px rgba(0,0,0,.4);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(0,0,0,.5)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#0f0906}
+.card .thumb img{width:100%;height:100%;object-fit:cover;object-position:center 40%;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .body{padding:10px 11px 12px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card h3{margin:0;font-size:clamp(15px,3.9vw,19px);font-weight:800;color:#ffe9bd;line-height:1.25}
+.card p{margin:0;color:var(--dim);font-size:clamp(11.5px,2.9vw,13.5px);line-height:1.55;text-wrap:balance}
+.card .pill{margin-top:9px;font-size:clamp(11.5px,2.9vw,13.5px);padding:7px 14px}
+
+/* soon card */
+.soon-art{display:grid;place-items:center;background:#120b07;border-bottom:1px dashed rgba(217,185,106,.28)}
+.soon-art svg.bg{position:absolute;inset:-6%;width:112%;height:112%;display:block;filter:blur(1.4px) saturate(1.05)}
+.soon-art::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(0deg,rgba(9,5,2,.62) 0%,rgba(9,5,2,.10) 48%,rgba(9,5,2,.40) 100%)}
+.soon-art.night::after{background:linear-gradient(0deg,rgba(9,5,2,.35) 0%,rgba(9,5,2,.02) 45%,rgba(9,5,2,.34) 100%)}
+.soon-chip{position:relative;z-index:1;display:inline-flex;align-items:center;gap:6px;
+  background:rgba(18,11,7,.72);border:1px solid rgba(217,185,106,.5);color:#f3d79a;
+  font-weight:800;font-size:12px;padding:6px 14px;border-radius:999px;letter-spacing:.2px;white-space:nowrap}
+.soon-chip.hot{background:rgba(217,185,106,.16);border-color:rgba(243,215,154,.7)}
+
+.card.soon{border-style:dashed;border-color:rgba(217,185,106,.3);box-shadow:none;background:rgba(255,255,255,.015)}
+.card.soon:hover{transform:none;box-shadow:none}
+
+/* banner card: full width right under the featured card, art on the side */
+.card.wide{grid-column:1/-1;flex-direction:row;align-items:stretch}
+.card.wide .thumb{flex:0 0 45%;aspect-ratio:auto;min-height:132px;border-bottom:0;
+  border-inline-end:1px dashed rgba(217,185,106,.28)}
+.card.wide .body{justify-content:center;padding:11px 12px 12px}
+.card.wide .pill{margin-top:7px}
+.card.newgame .thumb{border-bottom:0;border-inline-end:0}
+
+/* ===== surprise list ===== */
+.surprise .lead{margin:-2px 0 14px;color:var(--mut);font-size:13.5px;line-height:1.6;text-wrap:balance}
+.slist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.srow{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.02);
+  border:1px solid rgba(217,185,106,.18);border-radius:14px;padding:11px 13px}
+.srow .stxt{min-width:0}
+.srow b{display:block;font-size:clamp(13.5px,3.4vw,15px);font-weight:800;color:#dcc9a6;line-height:1.35}
+.srow small{display:block;margin-top:2px;color:#9d8767;font-size:clamp(11.5px,3vw,12.5px);line-height:1.55}
+.stag{flex:none;margin-inline-start:auto;font-size:11.5px;font-weight:800;padding:4px 11px;border-radius:999px;
+  border:1px solid rgba(217,185,106,.32);color:#c2a675;background:rgba(217,185,106,.06);white-space:nowrap}
+.stag.hot{color:#f3d79a;border-color:rgba(217,185,106,.5);background:rgba(217,185,106,.11)}
+
+/* ===== how ===== */
+.band{margin-top:34px}
+.band h2{font-size:clamp(18px,4.4vw,24px);font-weight:800;margin:0 0 12px;color:var(--acc2)}
+.how{display:grid;gap:10px}
+.how-item{display:flex;gap:11px;align-items:flex-start;background:rgba(255,255,255,.025);border:1px solid var(--line);
+  border-radius:14px;padding:12px 14px}
+.how-item .ic{width:30px;height:30px;flex:none;display:grid;place-items:center;border-radius:9px;
+  background:rgba(217,185,106,.12);color:var(--acc2);font-size:15px;font-weight:800}
+.how-item b{display:block;font-size:14.5px;color:#f0dcb6;font-weight:800}
+.how-item small{color:var(--mut);font-size:12.5px;line-height:1.55;display:block}
+
+.about{margin-top:30px;max-width:52ch}
+.about p{color:var(--dim);font-size:14px;line-height:1.8;margin:0}
+
+footer{margin-top:30px;padding:20px 0 34px;border-top:1px solid rgba(217,185,106,.16);
+  color:#9d8560;font-size:12.5px;line-height:1.9}
+footer b{color:#c9a86a;font-weight:700}
+
+@media(min-width:720px){
+  .feat{aspect-ratio:21/9;max-height:470px}
+  .grid{gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card.wide .thumb{flex:0 0 42%;min-height:224px}
+  .card.wide .body{padding:18px 22px;gap:8px}
+  .card.wide h3{font-size:clamp(20px,2.2vw,26px)}
+  .card.wide p{font-size:15px;max-width:46ch}
+  .card .body{padding:14px 15px 16px;gap:7px}
+  .how{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .how-item{flex-direction:column;gap:8px}
+  .about p{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .feat,.feat img,.card,.card .thumb img{transition:none}
+}
+
+/* ==== لينكات القنوات في الفوتر ==== */
+footer .social{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+footer .soc{display:inline-flex;align-items:center;border:1px solid rgba(217,185,106,.32);
+  background:rgba(217,185,106,.07);color:#d9b96a;font-weight:700;font-size:12.5px;
+  padding:6px 14px;border-radius:999px;text-decoration:none}
+footer .soc:hover{background:rgba(217,185,106,.16);border-color:rgba(243,215,154,.6);color:#f3d79a}
+
+/* ===== المقالات ===== */
+.page-head{padding:26px 0 4px}
+.page-head h1{margin:0 0 8px;font-size:clamp(27px,6.2vw,46px);font-weight:800;line-height:1.2;color:#fff4de;letter-spacing:-.2px}
+.page-head p{margin:0;color:var(--mut);font-size:clamp(14px,3.7vw,17px);max-width:54ch}
+.crumb{display:inline-flex;align-items:center;gap:6px;margin:16px 0 0;color:var(--acc2);
+  font-weight:800;font-size:13.5px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;
+  background:rgba(217,185,106,.07)}
+.crumb:hover{background:rgba(217,185,106,.15);border-color:rgba(243,215,154,.55)}
+.post-meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.post-meta span{font-size:12px;font-weight:800;color:#c2a675;border:1px solid rgba(217,185,106,.26);
+  background:rgba(217,185,106,.06);padding:4px 12px;border-radius:999px}
+.cover{margin:16px 0 0;border-radius:20px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 18px 40px rgba(0,0,0,.5);aspect-ratio:16/9;background:#0f0906}
+.cover img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.article{padding:20px 0 0;max-width:66ch}
+.article p{margin:0 0 14px;color:#ddc9a6;font-size:clamp(15px,3.9vw,17px);line-height:1.95}
+.article h2{margin:26px 0 10px;font-size:clamp(19px,4.6vw,24px);font-weight:800;color:var(--acc2);line-height:1.35}
+.article ul{margin:0 0 16px;padding-inline-start:20px;color:#ddc9a6;
+  font-size:clamp(15px,3.9vw,17px);line-height:1.9}
+.article li{margin:0 0 6px}
+.article b{color:#f7e3b6}
+.article a{color:var(--acc2);text-decoration:underline;text-underline-offset:3px}
+.quote{margin:18px 0;padding:14px 16px;border-inline-start:3px solid var(--acc);
+  background:rgba(217,185,106,.07);border-radius:12px;color:#f0dcb6;font-weight:700;line-height:1.85;
+  font-size:clamp(14.5px,3.8vw,16.5px)}
+.note{margin:20px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;
+  background:rgba(255,255,255,.02)}
+.note b{display:block;margin:0 0 4px;color:var(--acc2);font-size:14.5px}
+.note p{margin:0;color:var(--dim);font-size:14px;line-height:1.8}
+.more{margin:26px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:16px;
+  background:rgba(255,255,255,.02)}
+.more b{display:block;margin:0 0 6px;color:var(--acc2);font-size:14.5px}
+.more a{display:block;padding:9px 0;border-top:1px solid rgba(217,185,106,.16);
+  color:#e8d6b6;font-weight:700;font-size:14.5px}
+.more a:first-of-type{border-top:0}
+.more a:hover{color:var(--acc2)}
+.thumb.art{background:radial-gradient(120% 90% at 50% 10%,#2a180d,#100a06 70%)}
+.thumb.art svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+@media(min-width:720px){.cover{aspect-ratio:21/9}}
+
+/* ===== صفحة تصميم الألعاب ===== */
+.band .lead{margin:-2px 0 12px;color:var(--mut);font-size:13.5px;line-height:1.65;max-width:54ch;text-wrap:balance}
+.hdr .brand,.hdr .go{white-space:nowrap}
+.hdr .art{font-weight:800;font-size:13.5px;color:var(--acc2);white-space:nowrap;flex:none;
+  padding-inline-start:11px;border-inline-start:1px solid rgba(217,185,106,.34);line-height:1.1}
+.hdr .art:hover{color:#fff4de;border-color:var(--acc)}
+@media(max-width:430px){.hdr .wrap{gap:8px}.hdr .art{font-size:12.5px;padding-inline-start:8px}}
+@media(max-width:359px){.hdr .art{display:none}}
+.chips{margin:14px 0 0}
+@media(max-width:470px){.chips{gap:4px}.chip{padding:6px 8px;font-size:12px}}
+.page-head{padding:18px 0 4px}
+@media(max-width:359px){.chips{flex-wrap:wrap}}
+.stack{display:grid;grid-template-columns:1fr;gap:12px}
+.stack .card{grid-column:1/-1}
+.stack .card .thumb.art{background:radial-gradient(120% 100% at 50% 15%,#2c1a0d,#100a06 72%)}
+.contact{margin:30px 0 0;padding:20px 16px;border:1px solid rgba(217,185,106,.4);border-radius:18px;
+  background:linear-gradient(180deg,rgba(217,185,106,.11),rgba(217,185,106,.03));text-align:center}
+.contact h3{margin:0 0 8px;font-size:clamp(18px,4.4vw,22px);font-weight:800;color:var(--acc2)}
+.contact p{margin:0 auto 14px;max-width:46ch;color:#ddc9a6;font-size:clamp(14px,3.7vw,16px);line-height:1.85}
+.contact .social{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.contact .soc{display:inline-flex;align-items:center;border:1px solid rgba(217,185,106,.45);
+  background:rgba(217,185,106,.10);color:#f3d79a;font-weight:800;font-size:13.5px;
+  padding:8px 18px;border-radius:999px;text-decoration:none}
+.contact .soc:hover{background:rgba(217,185,106,.2);border-color:rgba(243,215,154,.7)}
+.contact .soc.primary{background:linear-gradient(180deg,#f7dfa6,#d9b96a);color:#2a1a08;border-color:#d9b96a;
+  box-shadow:0 8px 20px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.5)}
+.contact .soc.primary:hover{background:linear-gradient(180deg,#fdecc8,#e8ca83)}
+</style>
+</head>
+
+<body>
+<div id="fbhint" style="display:none;position:fixed;top:0;left:0;right:0;z-index:9999;background:#1d130b;border-bottom:2px solid #d9b96a;color:#f3d79a;font-family:system-ui,sans-serif;font-size:15px;line-height:1.6;padding:12px 44px 12px 14px;text-align:right;direction:rtl">
+لو اللعبة مش شغالة، دوس على ⋯ فوق واختار «فتح في المتصفح».
+<button onclick="document.getElementById('fbhint').remove()" aria-label="قفل" style="position:absolute;top:6px;left:8px;background:none;border:0;color:#f3d79a;font-size:20px;line-height:1;padding:6px 8px;cursor:pointer">×</button>
+</div>
+<script>
+(function(){try{var ua=navigator.userAgent||'';if(/FBAN|FBAV|FB_IAB|Instagram|Line\/|Messenger/i.test(ua)){var h=document.getElementById('fbhint');if(h){h.style.display='block';document.body.style.paddingTop='64px';}}}catch(e){}})();
+</script>
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark">م</span>ألعاب ماجد</a>
+    <a class="art" href="articles.html">مقالات</a>
+    <a class="go" href="falah.html">العب دلوقتي</a>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+
+    <nav class="chips" aria-label="أقسام">
+      <a class="chip" href="index.html#games">الألعاب</a>
+      <a class="chip" href="index.html#how">إزاي تلعب</a>
+      <a class="chip" href="index.html#about">عن الألعاب</a>
+      <a class="chip on" href="design.html">صمّم لعبتك</a>
+    </nav>
+
+    <div class="page-head">
+      <h1>تصميم ألعاب موبايل</h1>
+      <p>بشتغل على ألعاب قصيرة بالعربي المصري، بتفتح من اللينك على الموبايل على طول. تحت: إزاي بفكر في اللعبة، وإيه اللي أقدر أعمله لو عايز لعبة.</p>
+    </div>
+
+    <section class="band">
+      <h2>إزاي بفكر في اللعبة</h2>
+      <div class="stack">
+        <div class="card wide">
+          <div class="thumb art">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+              <path d="M128 232V154a72 72 0 0 1 144 0v78" fill="none" stroke="#d9b96a" stroke-width="11" stroke-linecap="round"/>
+              <path d="M100 232h200" stroke="#d9b96a" stroke-width="11" stroke-linecap="round"/>
+              <circle cx="200" cy="196" r="11" fill="#f3d79a"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>البداية من مكان</h3>
+            <p>قبل أي حاجة بختار مكان وناس: أرض، حارة، محل. المكان هو اللي بيقول اللعبة هتكون عن إيه.</p>
+          </div>
+        </div>
+        <div class="card wide">
+          <div class="thumb art">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+              <circle cx="200" cy="146" r="46" fill="none" stroke="#d9b96a" stroke-width="11"/>
+              <path d="M98 200h204" stroke="#d9b96a" stroke-width="11" stroke-linecap="round"/>
+              <path d="M152 236h96" stroke="#8a6234" stroke-width="11" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>حكاية تخلص في قعدة</h3>
+            <p>اللعبة بتخلص في جلسة واحدة. تفتح وتلعب وتوصل لآخرها، من غير انتظار ومن غير حساب.</p>
+          </div>
+        </div>
+        <div class="card wide">
+          <div class="thumb art">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+              <rect x="122" y="120" width="156" height="66" rx="33" fill="none" stroke="#d9b96a" stroke-width="11"/>
+              <path d="M186 138v30l26-15z" fill="#f3d79a"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>كل زرار له معنى</h3>
+            <p>مفيش أزرار زيادة. اللي بتعمله في اللعبة هو نفس اللي الحكاية بتتكلم عنه.</p>
+          </div>
+        </div>
+        <div class="card wide">
+          <div class="thumb art">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+              <rect x="108" y="112" width="184" height="96" rx="16" fill="none" stroke="#d9b96a" stroke-width="11"/>
+              <path d="M168 160h64" stroke="#8a6234" stroke-width="11" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>الشاشة صغيرة، فالخط كبير</h3>
+            <p>اللعبة بتتعمل للموبايل الأول: خط كبير، وأزرار في مكانها، ومشهد واحد واضح قدامك.</p>
+          </div>
+        </div>
+        <div class="card wide">
+          <div class="thumb art">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+              <path d="M148 224l92-92 26 26-92 92-36 10z" fill="none" stroke="#d9b96a" stroke-width="11" stroke-linejoin="round"/>
+              <path d="M226 144l24 24" stroke="#8a6234" stroke-width="11"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>بجرّب وأشيل</h3>
+            <p>أي حاجة مش ممتعة بتتشال. اللعبة لازم تتفهم من أول دقيقة، من غير شرح طويل.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <h2>لو عايز حد يعملك لعبة</h2>
+      <p class="lead">ده اللي أقدر أعمله، من غير كلام كبير.</p>
+      <div class="stack">
+        <div class="card wide">
+          <div class="thumb art">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+              <rect x="142" y="92" width="116" height="136" rx="14" fill="none" stroke="#d9b96a" stroke-width="11"/>
+              <path d="M188 138v44l34-22z" fill="#f3d79a"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>لعبة كاملة في صفحة واحدة</h3>
+            <p>لعبة من أولها لآخرها، بتفتح من لينك على أي موبايل، من غير تحميل ومن غير حساب.</p>
+          </div>
+        </div>
+        <div class="card wide">
+          <div class="thumb art">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+              <path d="M118 106h164a16 16 0 0 1 16 16v72a16 16 0 0 1-16 16h-72l-46 36v-36h-46a16 16 0 0 1-16-16v-72a16 16 0 0 1 16-16z" fill="none" stroke="#d9b96a" stroke-width="11" stroke-linejoin="round"/>
+              <path d="M168 150h64M168 180h44" stroke="#8a6234" stroke-width="11" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>حكاية بالعربي المصري</h3>
+            <p>الكلام بالعامية المصرية بأسلوب الناس، مش فصحى رسمية.</p>
+          </div>
+        </div>
+        <div class="card wide">
+          <div class="thumb art">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+              <rect x="112" y="104" width="176" height="120" rx="14" fill="none" stroke="#d9b96a" stroke-width="11"/>
+              <path d="M150 194l46-46 26 26-46 46z" fill="#f3d79a" opacity=".85"/>
+              <circle cx="236" cy="140" r="10" fill="#d9b96a"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>رسم مخصوص للعبة</h3>
+            <p>مشاهد اللعبة بتتعمل للعبة نفسها، مش صور جاهزة.</p>
+          </div>
+        </div>
+        <div class="card wide">
+          <div class="thumb art">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+              <path d="M160 100h80v136l-40-28-40 28z" fill="none" stroke="#d9b96a" stroke-width="11" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="body">
+            <h3>التقدم بيتحفظ على الجهاز</h3>
+            <p>اللاعب بيكمل من حيث ما وقف، من غير ما يعمل حساب.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="note"><b>الوقت والسعر مش مكتوبين هنا</b><p>كل لعبة غير التانية، فالتفاصيل بتتفق عليها في الكلام الأول. مش بوعد بمواعيد قبل ما أعرف اللعبة المطلوبة.</p></div>
+
+      <div class="contact" id="contact">
+        <h3>للتواصل</h3>
+        <p>ابعت رسالة على واتساب أو تليجرام، وقولي إيه اللعبة اللي في دماغك، ومين هيلعبها.</p>
+        <div class="social">
+          <a class="soc primary" href="https://wa.me/201095016901" target="_blank" rel="noopener">واتساب</a>
+          <a class="soc" href="https://t.me/+201095016901" target="_blank" rel="noopener">تليجرام</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <h2>شوف شغلي</h2>
+      <div class="grid">
+        <a class="card" href="falah.html">
+          <div class="thumb">
+            <img src="falah.jpg" alt="فلاح الغيط: زقاق في القرية وقت الغروب" width="1600" height="900" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>فلاح الغيط</h3>
+            <p>١٢ يوم في فدان الجد محمد: ازرع، بيع في السوق، وسلّم طلبات الناس.</p>
+            <span class="pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> العب</span>
+          </div>
+        </a>
+        <a class="card" href="mekwagi.html">
+          <div class="thumb">
+            <img src="mekwagi.jpg" alt="حكاوي المكوجي: محل الكوي في الحارة" width="1200" height="900" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>حكاوي المكوجي</h3>
+            <p>مكوجي في حارة، والإيجار بعد ٣ أيام. اكوي، عالج البقع، واسمع الحكايات.</p>
+            <span class="pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> العب</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="band">
+      <h2>أسئلة بتتكرر</h2>
+      <div class="note"><b>بتشتغل على أي موبايل؟</b><p>أي موبايل فيه متصفح. والأحسن تلف الموبايل بالعرض عشان تشوف الشاشة كاملة.</p></div>
+      <div class="note"><b>جوه فيسبوك أو انستجرام مش فاتحة؟</b><p>دوس على ⋯ فوق واختار «فتح في المتصفح»، وهتشتغل عادي.</p></div>
+      <div class="note"><b>التقدم بيروح لو قفلت الصفحة؟</b><p>لأ. بيتحفظ في المتصفح على نفس الجهاز، وبترجع تكمل من مكانك.</p></div>
+    </section>
+
+    <footer>
+      <div class="social">
+        <a class="soc" href="articles.html">المقالات</a>
+        <a class="soc" href="https://youtube.com/@magedgames-y8x" target="_blank" rel="noopener">يوتيوب</a>
+        <a class="soc" href="https://www.tiktok.com/@magedgamesy8x" target="_blank" rel="noopener">تيك توك</a>
+      </div>
+      <b>ألعاب ماجد</b> · كل الألعاب تشتغل على الموبايل من غير تحميل
+    </footer>
+  </div>
+</main>
+</body>
+</html>
