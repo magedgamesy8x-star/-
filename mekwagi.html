@@ -7290,5 +7290,16 @@ function advanceStory() {
   }, true);
 })();
 </script>
+<style id="hudwide">
+/* الشريط العلوي: عريض على قد الشاشة زي الأول، مش مضغوط في النص */
+#hud{justify-content:flex-start!important;overflow:hidden!important;gap:1.1vw!important}
+#hud .spacer{display:block!important;flex:1 1 auto!important}
+.gfs-overlay #hud{padding-left:62px!important}
+@media (max-width:600px){
+  #hud{justify-content:center!important;gap:6px!important}
+  #hud .spacer{display:none!important}
+  .gfs-overlay #hud{padding-left:44px!important}
+}
+</style>
 </body>
 </html>
